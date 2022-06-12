@@ -1,1 +1,1 @@
-Welcome to the gitnoter-charts wiki!
+Welcome to the batnoter-charts wiki!
